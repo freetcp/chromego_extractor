@@ -49,19 +49,7 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: 🇭🇰 HK-hysteria | 2-1
-  type: hysteria
-  server: quick.634570.xyz
-  port: 34568
-  auth-str: alvin9999.com
-  sni: quick.634570.xyz
-  skip-cert-verify: false
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
-  alpn:
-  - hysteria
-- name: 🇺🇸 US-tuic | 3-1
+- name: 🇺🇸 US-tuic | 2-1
   type: tuic
   server: quick2.634570.xyz
   port: 33556
