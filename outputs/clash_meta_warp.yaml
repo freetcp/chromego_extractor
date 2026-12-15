@@ -102,7 +102,7 @@ proxies:
 - name: 🇫🇷 FR-hysteria | 4-1
   type: hysteria
   server: 62.210.70.191
-  port: 24667
+  port: 33221
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true
