@@ -51,11 +51,23 @@ proxies:
   down: 55 Mbps
 - name: 🇺🇸 US-hysteria | 2-1
   type: hysteria
-  server: 204.202.24.20
+  server: 204.202.24.21
   port: 35678
   auth-str: dongtaiwang.com
-  up: 100 Mbps
-  down: 100 Mbps
+  up: 20 Mbps
+  down: 20 Mbps
+  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+- name: 🇺🇸 US-hysteria | 3-1
+  type: hysteria
+  server: 204.202.24.22
+  port: 35678
+  auth-str: dongtaiwang.com
+  up: 20 Mbps
+  down: 20 Mbps
   sni: www.bing.com
   skip-cert-verify: true
   alpn:
@@ -73,41 +85,11 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: 🏳 Unknown-hysteria2 | 5-1
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::10
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🏳 Unknown-hysteria2 | 6-1
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::11
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: 🏳 Unknown-hysteria2 | 7-1
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::12
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
 - name: 🇺🇸 US-Hysteria | 1-0
   type: hysteria
   server: 137.175.82.41
-  port: 20022
-  ports: 20022
+  port: 45678
+  ports: 45678
   auth-str: dongtaiwang.com
   up: 50
   down: 200
@@ -119,9 +101,9 @@ proxies:
   - h3
 - name: 🇺🇸 US-Hysteria | 2-0
   type: hysteria
-  server: 137.175.82.44
-  port: 443
-  ports: 443
+  server: 137.175.82.41
+  port: 25671
+  ports: 25671
   auth-str: dongtaiwang.com
   up: 50
   down: 200
@@ -131,17 +113,31 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: 🇩🇪 DE-Hysteria | 3-0
+- name: 🇺🇸 US-Hysteria | 3-0
   type: hysteria
-  server: 5.83.129.90
-  port: 54177
-  ports: 54177
+  server: 137.175.82.41
+  port: 25672
+  ports: 25672
   auth-str: dongtaiwang.com
   up: 50
   down: 200
   fast-open: true
   protocol: udp
-  sni: apple.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: 🇺🇸 US-Hysteria | 4-0
+  type: hysteria
+  server: 137.175.82.41
+  port: 25673
+  ports: 25673
+  auth-str: dongtaiwang.com
+  up: 50
+  down: 200
+  fast-open: true
+  protocol: udp
+  sni: bing.com
   skip-cert-verify: true
   alpn:
   - h3
